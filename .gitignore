@@ -1,0 +1,27 @@
+# Compilation
+src/*.o
+src/*.obj
+src/*.d
+super_bulles
+super_bulles.exe
+*.exe
+
+# Editeurs / IDE
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp.bak
+
+# Donnees runtime (regenerees a chaque execution)
+sauvegardes.txt
+scores.txt
+
+# Logs
+*.log
